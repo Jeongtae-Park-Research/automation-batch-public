@@ -1,2 +1,2 @@
-# automation-batch
+# automation-batch-public
 AI 결과/자동화 도구/batch file
